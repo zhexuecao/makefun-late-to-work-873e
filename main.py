@@ -1,3 +1,5 @@
+"""Write the late-to-work excuse to the entry file."""
+
 import os
 
 LINE = (
